@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans Arabic', 'Noto Nastaliq Urdu', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.font-urdu {
+  font-family: 'Noto Sans Arabic', 'Noto Nastaliq Urdu', sans-serif;
+}
+
+.font-nastaliq {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+  line-height: 2.2;
+}
+
+.font-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  direction: ltr;
+  display: inline-block;
+}
+
+/* Print Styles for A4 Worksheets */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-worksheet, .printable-worksheet * {
+    visibility: visible;
+  }
+  .printable-worksheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background: white !important;
+    color: black !important;
+    font-size: 14pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+}
+

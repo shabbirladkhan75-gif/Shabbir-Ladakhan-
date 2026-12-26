@@ -1,0 +1,6 @@
+{
+  "name": "UHPS Lakshmeshwar - Maths Learning App",
+  "description": "An interactive, child-friendly Urdu interface Mathematics learning web application for Classes 1 to 7 at UHPS Lakshmeshwar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
